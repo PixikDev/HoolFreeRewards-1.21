@@ -1,0 +1,4 @@
+name: HoolFreeRewards
+version: '${project.version}'
+main: pixik.ru.hoolfreerewards.HoolFreeRewards
+api-version: '1.21'
