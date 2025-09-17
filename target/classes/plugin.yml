@@ -1,0 +1,13 @@
+name: HoolFreeRewards
+version: '1.0.0'
+main: pixik.ru.hoolfreerewards.HoolFreeRewards
+api-version: '1.21'
+author: PixikDev
+commands:
+  free:
+    description: Activate free donate period
+    usage: /free
+permissions:
+  hoolfreerewards.use:
+    description: Allows to use /free command
+    default: true

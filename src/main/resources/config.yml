@@ -1,0 +1,25 @@
+# Настройки плагина
+cooldown:
+  duration-minutes: 30
+  message: "&aВы активировали бесплатный донат на 30 минут!"
+  complete-message: "&aВремя вышло! Вам выдан донат Knight!"
+  already-active: "&cВы уже активировали бесплатный донат!"
+  cooldown-message: "&cВы уже использовали эту команду. Попробуйте позже."
+
+# Настройки боссбара
+bossbar:
+  title: "&aБесплатный донат: {time} осталось"
+  color: GREEN
+  style: SOLID
+  progress: true
+
+# Настройки доната
+donate:
+  permission: "knight"
+  command: "lp user {player} parent add {permission}"
+
+# Сообщения
+messages:
+  no-permission: "&cУ вас нет прав для использования этой команды!"
+  reload: "&aКонфиг перезагружен!"
+  error: "&cПроизошла ошибка!"
